@@ -5,7 +5,7 @@
  */
 window.LECTURE_CONFIG = {
   // Apps Script 웹앱 배포 주소 (배포 → 웹 앱 URL). 끝이 /exec 인 주소를 그대로 붙여 넣으세요.
-  appUrl: '',
+  appUrl: 'https://script.google.com/macros/s/AKfycbwhfj1mmRIIdA8uT8KkGiWIf2Fc07ZIbshMv7WQHUqQB2hLNYhEv6ACaa8WN5UBRd6G6g/exec',
 
   title: 'AI와 함께 만드는 교실 속 웹앱',
   subtitle: '문제를 정의하고, AI와 설계하고, 교사가 검증합니다.',
