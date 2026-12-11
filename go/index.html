@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>연수 웹앱으로 이동 중…</title>
+<script>document.write('<script src="../config.js?v=' + Date.now() + '"><\/script>');</script>
+<style>body{font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;background:#142D49;color:#fff;text-align:center;padding:20px}a{color:#E7B45E;font-weight:700}</style>
+</head>
+<body>
+<div id="msg">연수 웹앱으로 이동하고 있습니다…</div>
+<script>
+(function () {
+  var c = window.LECTURE_CONFIG || {}, u = String(c.appUrl || '').trim();
+  var ok = /^https:\/\/script\.google\.com\/[^\s"'<>]+$/.test(u);
+  var m = document.getElementById('msg');
+  if (ok) { location.replace(u); m.innerHTML = '이동하지 않으면 <a id="lnk">여기를 누르세요</a>.'; document.getElementById('lnk').href = u; }
+  else { m.innerHTML = '웹앱 주소가 아직 설정되지 않았습니다.<br><a href="../">안내 페이지로 돌아가기</a>'; }
+})();
+</script>
+</body>
+</html>
